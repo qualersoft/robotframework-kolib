@@ -17,7 +17,7 @@ pluginManagement {
     id("io.gitlab.arturbosch.detekt") version "1.23.7"
 
     // documentation
-    id("org.jetbrains.dokka") version "1.9.20"
+    id("org.jetbrains.dokka") version "2.3.1"
     id("org.asciidoctor.jvm.convert") version "4.0.4"
   }
 }
